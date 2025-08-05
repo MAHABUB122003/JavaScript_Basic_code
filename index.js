@@ -13,3 +13,5 @@ console.log(typeof num)
 let num1 = '20'
 
 console.log(typeof num1)
+alert("Hello! Mahabub")
+document.write("Mahabub")
